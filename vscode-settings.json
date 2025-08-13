@@ -1,0 +1,81 @@
+{
+    "editor.fontFamily": "JetBrains Mono",
+    "editor.fontSize": 16,
+    "editor.lineHeight": 1.7,
+    "editor.tabSize": 4,
+    "editor.rulers": [80, 120],
+    "editor.wordWrap": "on",
+    "workbench.startupEditor": "newUntitledFile",
+    "editor.renderLineHighlight": "gutter",
+    "editor.fontLigatures": true,
+    "workbench.editor.labelFormat": "short",
+    "explorer.compactFolders": false,
+    "editor.semanticHighlighting.enabled": false,
+    "breadcrumbs.enabled": false,
+    "editor.scrollbar.horizontal": "hidden",
+    "workbench.statusBar.visible": false,
+    "editor.scrollbar.vertical": "hidden",
+    "github.copilot.enable": {
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "typescript": true,
+        "javascript": true
+    },
+    "apc.font.family": "Inter",
+    "window.commandCenter": false,
+    "chat.commandCenter.enabled": false,
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.patterns": {
+        "*.ts": "${capture}.js",
+        "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+        "*.jsx": "${capture}.js",
+        "*.tsx": "${capture}.ts",
+        "tsconfig.json": "tsconfig.*.json",
+        "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock"
+    },
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+    "terminal.integrated.enableMultiLinePasteWarning": "never",
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "explorer.confirmPasteNative": false,
+    "liveServer.settings.donotShowInfoMsg": true,
+    "git.confirmSync": false,
+    "workbench.editorAssociations": {
+        "*.svg": "default"
+    },
+    "editor.insertSpaces": false,
+    "prettier.useTabs": false,
+    "prettier.tabWidth": 4,
+    "workbench.settings.applyToAllProfiles": ["prettier.tabWidth"],
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.stickyTabStops": true,
+    "xml.server.preferBinary": true,
+    "git.suggestSmartCommit": false,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorBlinking": "smooth",
+    "workbench.activityBar.location": "top",
+    "workbench.colorCustomizations": {},
+    "workbench.editor.empty.hint": "hidden",
+    "editor.wordBasedSuggestions": "off",
+    "editor.suggestSelection": "recentlyUsed",
+    "emmet.includeLanguages": {
+        "javascript": "html",
+        "javascriptreact": "html"
+    },
+    "editor.quickSuggestions": {
+        "strings": "on"
+    },
+    "files.autoSave": "afterDelay",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "github.copilot.advanced": {
+        "language": "pt-BR"
+    },
+    "workbench.secondarySideBar.defaultVisibility": "visible",
+    "prettier.bracketSameLine": true,
+    "prettier.htmlWhitespaceSensitivity": "strict",
+    "prettier.proseWrap": "never",
+    "workbench.colorTheme": "Min Dark",
+    "workbench.iconTheme": "symbols"
+}
